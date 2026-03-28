@@ -8,9 +8,8 @@ Interaktivní analytický dashboard maloobchodního prodeje alkoholu ve státě 
 
 - *Tržní podíl*: Společnost Diageo ovládá 20 % trhu
 
-![Stáhnout .pbix file](https://drive.google.com/file/d/1pbSVwbuO212yrYZ4dmthGbXpyxK_nbVW/view?usp=drive_link)
+[Stáhnout .pbix file](https://drive.google.com/file/d/1pbSVwbuO212yrYZ4dmthGbXpyxK_nbVW/view?usp=drive_link)
 
-![Sales Overview](screenshots/sales_overview.png)
 
 ![Dashboard](screenshots/dashboard_demo.gif)
 
